@@ -102,3 +102,7 @@ Francesco Marani, TU Delft, MSc Robotics, 2025/26.
 - The pictures and videos come from the [View-of-Delft dataset](https://intelligent-vehicles.org/datasets/view-of-delft/), free for non-commercial research under its own licence: A. Palffy, E. Pool, S. Baratam, J. Kooij and D. Gavrila, "Multi-class Road User Detection with 3+1D Radar in the View-of-Delft Dataset", IEEE Robotics and Automation Letters, 2022.
 - The road planes in `third_party/ground_planes.json` were computed by the Intelligent Vehicles group of TU Delft.
 - YOLOv4 is by A. Bochkovskiy, C.-Y. Wang and H.-Y. M. Liao, with the weights from [AlexeyAB/darknet](https://github.com/AlexeyAB/darknet).
+
+## Data and materials
+
+The recordings, their labels and the YOLOv4 weights are not included, the setup above says where to get them. The pictures and videos on this page were made from the View-of-Delft dataset and stay under its research licence.
