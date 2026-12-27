@@ -1,4 +1,4 @@
-# How far away is that pedestrian?
+# 3D Pedestrian Detection with Camera, LiDAR and Radar
 
 A camera sees that somebody is there, but not how far away. This project combines a camera with LiDAR and radar to find the people 5 to 40 m in front of a car and tell where each of them stands.
 
